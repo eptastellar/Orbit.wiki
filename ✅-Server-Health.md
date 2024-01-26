@@ -1,5 +1,6 @@
 ### Introduction
 
+Server Health is used to monitor the server and reactivate it in case it goes down.
 <br>
 
 > ##### Response status
