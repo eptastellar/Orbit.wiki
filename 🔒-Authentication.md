@@ -1,5 +1,3 @@
-## 🔒 Authentication - API
-
 ### Introduction
 
 <br>
@@ -39,10 +37,10 @@
       <code>POST</code>
       <code><b>/auth/sign-up</b></code>
    </summary><br>
-   
+
 >   <h4>Request</h4>
 >
->   <h5>Body</h5>
+>   <h6>Body</h6>
 >   <table>
 >      <th><code>Name</code></th>
 >      <th><code>Type</code></th>
@@ -52,13 +50,13 @@
 >      </tr>
 >   </table>
 >
->   <h5>Parameters</h5>
+>   <h6>Parameters</h6>
 >   <code>None</code>
 >
->   <h5>Headers</h5>
+>   <h6>Headers</h6>
 >   <code>Content-Type: application/json</code>
 >
->   <h5>Authorization</h5>
+>   <h6>Authorization</h6>
 >   <table>
 >      <th><code>Type</code></th>
 >      <th><code>Description</code></th>
@@ -69,20 +67,18 @@
 >   </table>
 >
 >   <h4>Response</h4>
->   <details>
->      <summary><code>{ success: true, status: 200, jwt: jwt, username: username }</code></summary>
->      <br>
->      <table>
->      <th><code>Name</code></th>
->      <th><code>Description</code></th>
->      <tr>
->         <td>jwt</td>
->         <td>Session JWT</td>
->      </tr>
->      <tr>
->         <td>username</td>
->         <td>Personal user logged username</td>
->      </tr>
->      </table>
->   </details>
+>   <code>{ success: true, jwt, username }</code>
+>    <br><br>
+>    <table>
+>    <th><code>Name</code></th>
+>    <th><code>Description</code></th>
+>    <tr>
+>    <td>jwt</td>
+>    <td>Session JWT</td>
+>    </tr>
+>    <tr>
+>    <td>username</td>
+>    <td>Personal user logged username</td>
+>    </tr>
+>    </table>
 </details>
