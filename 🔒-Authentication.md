@@ -1,5 +1,6 @@
 ### Introduction
 
+Authentication is used to create, validate, and log users into the app
 <br>
 
 > ##### Response status
